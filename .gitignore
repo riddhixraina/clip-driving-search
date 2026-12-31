@@ -1,0 +1,22 @@
+# Model weights
+model/
+*.pt
+*.onnx
+*.bin
+*.safetensors
+
+# Dataset
+data/images/
+data/sample.json
+data/urls.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+.env.*
+.DS_Store

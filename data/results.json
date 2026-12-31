@@ -1,0 +1,246 @@
+{
+ "queries": [
+  {
+   "query": "a photo of a snowy street",
+   "matches": 172,
+   "chance": 0.0860000029206276,
+   "p10": 1.0,
+   "ap": 0.5969111863956895,
+   "targets": [],
+   "hybrid": {
+    "p10": 1.0,
+    "ap": 0.5969111863956895
+   }
+  },
+  {
+   "query": "a photo of driving in the rain",
+   "matches": 145,
+   "chance": 0.07249999791383743,
+   "p10": 1.0,
+   "ap": 0.6599840887661638,
+   "targets": [],
+   "hybrid": {
+    "p10": 1.0,
+    "ap": 0.6599840887661638
+   }
+  },
+  {
+   "query": "a photo of a street at night",
+   "matches": 805,
+   "chance": 0.4025000035762787,
+   "p10": 1.0,
+   "ap": 0.9712684394409938,
+   "targets": [],
+   "hybrid": {
+    "p10": 1.0,
+    "ap": 0.9712684394409938
+   }
+  },
+  {
+   "query": "a photo of the road at dawn or dusk",
+   "matches": 142,
+   "chance": 0.07100000232458115,
+   "p10": 0.4000000059604645,
+   "ap": 0.22957498254910322,
+   "targets": [],
+   "hybrid": {
+    "p10": 0.4000000059604645,
+    "ap": 0.22957498254910322
+   }
+  },
+  {
+   "query": "a photo of a highway",
+   "matches": 490,
+   "chance": 0.24500000476837158,
+   "p10": 0.8999999761581421,
+   "ap": 0.7380044742506378,
+   "targets": [],
+   "hybrid": {
+    "p10": 0.8999999761581421,
+    "ap": 0.7380044742506378
+   }
+  },
+  {
+   "query": "a photo of a residential street",
+   "matches": 255,
+   "chance": 0.1274999976158142,
+   "p10": 0.8999999761581421,
+   "ap": 0.46852183622472426,
+   "targets": [],
+   "hybrid": {
+    "p10": 0.8999999761581421,
+    "ap": 0.46852183622472426
+   }
+  },
+  {
+   "query": "a photo of a highway at night",
+   "matches": 188,
+   "chance": 0.09399999678134918,
+   "p10": 0.8999999761581421,
+   "ap": 0.6230614033151181,
+   "parts": [
+    "a photo of a highway",
+    "a photo of a street at night"
+   ],
+   "composed": {
+    "p10": 0.6000000238418579,
+    "ap": 0.6007638079054812
+   },
+   "targets": [],
+   "hybrid": {
+    "p10": 0.8999999761581421,
+    "ap": 0.6230614033151181
+   }
+  },
+  {
+   "query": "a photo of a snowy residential street",
+   "matches": 33,
+   "chance": 0.016499999910593033,
+   "p10": 0.800000011920929,
+   "ap": 0.5473486004453717,
+   "parts": [
+    "a photo of a snowy street",
+    "a photo of a residential street"
+   ],
+   "composed": {
+    "p10": 0.699999988079071,
+    "ap": 0.5394403862230706
+   },
+   "targets": [],
+   "hybrid": {
+    "p10": 0.800000011920929,
+    "ap": 0.5473486004453717
+   }
+  },
+  {
+   "query": "a photo of a rainy street at night",
+   "matches": 54,
+   "chance": 0.027000000700354576,
+   "p10": 0.8999999761581421,
+   "ap": 0.6033905877007378,
+   "parts": [
+    "a photo of driving in the rain",
+    "a photo of a street at night"
+   ],
+   "composed": {
+    "p10": 0.30000001192092896,
+    "ap": 0.4530682387175383
+   },
+   "targets": [],
+   "hybrid": {
+    "p10": 0.8999999761581421,
+    "ap": 0.6033905877007378
+   }
+  },
+  {
+   "query": "a photo of a bus on the road",
+   "matches": 261,
+   "chance": 0.13050000369548798,
+   "p10": 0.699999988079071,
+   "ap": 0.27608194753127996,
+   "targets": [
+    "bus"
+   ],
+   "hybrid": {
+    "p10": 0.8999999761581421,
+    "ap": 0.2882333222020175
+   }
+  },
+  {
+   "query": "a photo of a rider and a bicycle",
+   "matches": 80,
+   "chance": 0.03999999910593033,
+   "p10": 0.30000001192092896,
+   "ap": 0.10280094146728516,
+   "parts": [
+    "a photo of a rider",
+    "a photo of a bicycle"
+   ],
+   "composed": {
+    "p10": 0.30000001192092896,
+    "ap": 0.09163457155227661
+   },
+   "targets": [
+    "person",
+    "bicycle"
+   ],
+   "hybrid": {
+    "p10": 0.699999988079071,
+    "ap": 0.13027433156967164
+   }
+  },
+  {
+   "query": "a photo of a pedestrian",
+   "matches": 688,
+   "chance": 0.3440000116825104,
+   "p10": 1.0,
+   "ap": 0.5923594984897348,
+   "targets": [
+    "person"
+   ],
+   "hybrid": {
+    "p10": 1.0,
+    "ap": 0.5962075965349064
+   }
+  },
+  {
+   "query": "a bus in the rain",
+   "matches": 28,
+   "chance": 0.014000000432133675,
+   "p10": 0.20000000298023224,
+   "ap": 0.2366659470966884,
+   "parts": [
+    "a photo of a bus on the road",
+    "a photo of driving in the rain"
+   ],
+   "composed": {
+    "p10": 0.4000000059604645,
+    "ap": 0.2823145730154855
+   },
+   "targets": [
+    "bus"
+   ],
+   "hybrid": {
+    "p10": 0.699999988079071,
+    "ap": 0.3211538791656494
+   }
+  }
+ ],
+ "mean": {
+  "chance": 0.12850000164829767,
+  "p10": 0.7692307634995534,
+  "ap": 0.511228764128733
+ },
+ "comparison": {
+  "count": 5,
+  "rerank_k": 50,
+  "baseline": {
+   "p10": 0.6199999958276748,
+   "ap": 0.42265349600504026
+  },
+  "composed": {
+   "p10": 0.46000000834465027,
+   "ap": 0.3934443154827704
+  },
+  "hybrid": {
+   "p10": 0.799999988079071,
+   "ap": 0.44504576043930977
+  }
+ },
+ "detector": {
+  "model": "YOLOv10m",
+  "revision": "ccbc5b387ba1bf7352fdd75c6fc2fec4220d6486",
+  "threshold": 0.25
+ },
+ "object_comparison": {
+  "count": 4,
+  "baseline": {
+   "p10": 0.5500000007450581,
+   "ap": 0.3019770836462471
+  },
+  "hybrid": {
+   "p10": 0.824999988079071,
+   "ap": 0.3339672823680612
+  }
+ }
+}
