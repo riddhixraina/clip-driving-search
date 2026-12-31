@@ -1,0 +1,229 @@
+{
+  "sample_hash": "39ee4e61fc300ac754b8ce942211c189445a62421049cd8c42b690166fa9452d",
+  "images": 2000,
+  "clip_device": "mps",
+  "yolo_revision": "ccbc5b387ba1bf7352fdd75c6fc2fec4220d6486",
+  "threshold": 0.25,
+  "results": [
+    {
+      "candidates": 25,
+      "mean_seconds": 2.122448927286314,
+      "p10": 0.6999999955296516,
+      "ap": 0.31840625932296884,
+      "queries": [
+        {
+          "query": "a photo of a bus on the road",
+          "relevant": 261,
+          "reachable": 17,
+          "recall": 0.06513409961685823,
+          "seconds": 2.0230328750330955,
+          "p10": 0.8999999761581421,
+          "ap": 0.28262580491573874
+        },
+        {
+          "query": "a photo of a rider and a bicycle",
+          "relevant": 80,
+          "reachable": 6,
+          "recall": 0.075,
+          "seconds": 2.218064459040761,
+          "p10": 0.4000000059604645,
+          "ap": 0.11166437864303588
+        },
+        {
+          "query": "a photo of a pedestrian",
+          "relevant": 688,
+          "reachable": 21,
+          "recall": 0.030523255813953487,
+          "seconds": 2.11620925005991,
+          "p10": 1.0,
+          "ap": 0.5927898495696312
+        },
+        {
+          "query": "a bus in the rain",
+          "relevant": 28,
+          "reachable": 6,
+          "recall": 0.21428571428571427,
+          "seconds": 2.132489125011489,
+          "p10": 0.5,
+          "ap": 0.28654500416346956
+        }
+      ]
+    },
+    {
+      "candidates": 50,
+      "mean_seconds": 4.063395614241017,
+      "p10": 0.824999988079071,
+      "ap": 0.3339674723721396,
+      "queries": [
+        {
+          "query": "a photo of a bus on the road",
+          "relevant": 261,
+          "reachable": 24,
+          "recall": 0.09195402298850575,
+          "seconds": 3.880168290925212,
+          "p10": 0.8999999761581421,
+          "ap": 0.2882340822183309
+        },
+        {
+          "query": "a photo of a rider and a bicycle",
+          "relevant": 80,
+          "reachable": 10,
+          "recall": 0.125,
+          "seconds": 4.538471915991977,
+          "p10": 0.699999988079071,
+          "ap": 0.13027433156967164
+        },
+        {
+          "query": "a photo of a pedestrian",
+          "relevant": 688,
+          "reachable": 43,
+          "recall": 0.0625,
+          "seconds": 3.879158957977779,
+          "p10": 1.0,
+          "ap": 0.5962075965349064
+        },
+        {
+          "query": "a bus in the rain",
+          "relevant": 28,
+          "reachable": 10,
+          "recall": 0.35714285714285715,
+          "seconds": 3.9557832920691,
+          "p10": 0.699999988079071,
+          "ap": 0.3211538791656494
+        }
+      ]
+    },
+    {
+      "candidates": 100,
+      "mean_seconds": 8.17775508298655,
+      "p10": 0.824999988079071,
+      "ap": 0.3613936536570306,
+      "queries": [
+        {
+          "query": "a photo of a bus on the road",
+          "relevant": 261,
+          "reachable": 41,
+          "recall": 0.15708812260536398,
+          "seconds": 7.914268249995075,
+          "p10": 0.8999999761581421,
+          "ap": 0.3010442448758531
+        },
+        {
+          "query": "a photo of a rider and a bicycle",
+          "relevant": 80,
+          "reachable": 13,
+          "recall": 0.1625,
+          "seconds": 8.226970416028053,
+          "p10": 0.699999988079071,
+          "ap": 0.1289412260055542
+        },
+        {
+          "query": "a photo of a pedestrian",
+          "relevant": 688,
+          "reachable": 77,
+          "recall": 0.1119186046511628,
+          "seconds": 8.435670082923025,
+          "p10": 1.0,
+          "ap": 0.6043940699377726
+        },
+        {
+          "query": "a bus in the rain",
+          "relevant": 28,
+          "reachable": 20,
+          "recall": 0.7142857142857143,
+          "seconds": 8.134111583000049,
+          "p10": 0.699999988079071,
+          "ap": 0.41119507380894255
+        }
+      ]
+    },
+    {
+      "candidates": 200,
+      "mean_seconds": 15.895598844246706,
+      "p10": 0.824999988079071,
+      "ap": 0.3708667423952861,
+      "queries": [
+        {
+          "query": "a photo of a bus on the road",
+          "relevant": 261,
+          "reachable": 66,
+          "recall": 0.25287356321839083,
+          "seconds": 15.453545916941948,
+          "p10": 0.8999999761581421,
+          "ap": 0.3297428408801784
+        },
+        {
+          "query": "a photo of a rider and a bicycle",
+          "relevant": 80,
+          "reachable": 18,
+          "recall": 0.225,
+          "seconds": 16.02229879202787,
+          "p10": 0.699999988079071,
+          "ap": 0.1439032793045044
+        },
+        {
+          "query": "a photo of a pedestrian",
+          "relevant": 688,
+          "reachable": 142,
+          "recall": 0.2063953488372093,
+          "seconds": 16.378928584046662,
+          "p10": 1.0,
+          "ap": 0.6213568753974382
+        },
+        {
+          "query": "a bus in the rain",
+          "relevant": 28,
+          "reachable": 23,
+          "recall": 0.8214285714285714,
+          "seconds": 15.727622083970346,
+          "p10": 0.699999988079071,
+          "ap": 0.38846397399902344
+        }
+      ]
+    },
+    {
+      "candidates": 400,
+      "mean_seconds": 32.23011115624104,
+      "p10": 0.824999988079071,
+      "ap": 0.3994380013345557,
+      "queries": [
+        {
+          "query": "a photo of a bus on the road",
+          "relevant": 261,
+          "reachable": 95,
+          "recall": 0.36398467432950193,
+          "seconds": 32.66782870795578,
+          "p10": 0.8999999761581421,
+          "ap": 0.36464015916846265
+        },
+        {
+          "query": "a photo of a rider and a bicycle",
+          "relevant": 80,
+          "reachable": 29,
+          "recall": 0.3625,
+          "seconds": 32.38570437498856,
+          "p10": 0.699999988079071,
+          "ap": 0.20321526527404785
+        },
+        {
+          "query": "a photo of a pedestrian",
+          "relevant": 688,
+          "reachable": 249,
+          "recall": 0.36191860465116277,
+          "seconds": 31.68007308396045,
+          "p10": 1.0,
+          "ap": 0.6565349933712982
+        },
+        {
+          "query": "a bus in the rain",
+          "relevant": 28,
+          "reachable": 24,
+          "recall": 0.8571428571428571,
+          "seconds": 32.186838458059356,
+          "p10": 0.699999988079071,
+          "ap": 0.37336158752441406
+        }
+      ]
+    }
+  ]
+}

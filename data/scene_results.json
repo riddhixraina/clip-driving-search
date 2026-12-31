@@ -1,0 +1,471 @@
+{
+  "sample_hash": "39ee4e61fc300ac754b8ce942211c189445a62421049cd8c42b690166fa9452d",
+  "prompts": {
+    "weather": {
+      "rainy": "a dashcam photo of driving in the rain",
+      "snowy": "a dashcam photo of driving in the snow",
+      "clear": "a dashcam photo of driving in clear weather"
+    },
+    "timeofday": {
+      "night": "a dashcam photo of driving at night",
+      "daytime": "a dashcam photo of driving in the daytime",
+      "dawn/dusk": "a dashcam photo of driving at dawn or dusk"
+    }
+  },
+  "weather": {
+    "predicted": 2000,
+    "scored": 1385,
+    "excluded": {
+      "undefined": 217,
+      "partly cloudy": 138,
+      "overcast": 257,
+      "foggy": 3
+    },
+    "correct": 1092,
+    "accuracy": 0.7884476534296029,
+    "balanced_accuracy": 0.7199622164355501,
+    "majority_baseline": 0.7711191335740072,
+    "recall": {
+      "rainy": 0.8137931034482758,
+      "snowy": 0.5174418604651163,
+      "clear": 0.8286516853932584
+    },
+    "confusion": {
+      "rainy": {
+        "rainy": 118,
+        "snowy": 4,
+        "clear": 23
+      },
+      "snowy": {
+        "rainy": 11,
+        "snowy": 89,
+        "clear": 72
+      },
+      "clear": {
+        "rainy": 144,
+        "snowy": 39,
+        "clear": 885
+      }
+    }
+  },
+  "retrieval": {
+    "candidates": 50,
+    "threshold": 0.25,
+    "yolo_revision": "ccbc5b387ba1bf7352fdd75c6fc2fec4220d6486",
+    "queries": [
+      {
+        "query": "a bus in the rain",
+        "scene": "rainy",
+        "targets": [
+          "bus"
+        ],
+        "matches": 28,
+        "reachable": 10,
+        "clip": {
+          "p10": 0.20000000298023224,
+          "ap": 0.2366659470966884,
+          "top10": [
+            "b355880f-7cb7ed1e.jpg",
+            "b45f01c5-85bc12e8.jpg",
+            "bd1b8b79-6a41406e.jpg",
+            "b26cfcdc-7b00747d.jpg",
+            "b836b14a-fb13c905.jpg",
+            "bd1b8b79-eb8f047f.jpg",
+            "bbe91656-17f3e492.jpg",
+            "bcb356f6-520dd65c.jpg",
+            "b700e409-b6515113.jpg",
+            "bcf8b229-8bcd6901.jpg"
+          ]
+        },
+        "hybrid": {
+          "p10": 0.699999988079071,
+          "ap": 0.3211538791656494,
+          "top10": [
+            "b355880f-7cb7ed1e.jpg",
+            "b45f01c5-85bc12e8.jpg",
+            "bcb356f6-520dd65c.jpg",
+            "b9b53753-91a5d5f8.jpg",
+            "b9332578-307665bc.jpg",
+            "b263f57d-1ccf6e51.jpg",
+            "b94eb13b-6189d792.jpg",
+            "b90327ce-86c1d1f4.jpg",
+            "b26cfcdc-2e290c42.jpg",
+            "b9d34460-5d3c8bcf.jpg"
+          ]
+        },
+        "scene_aware": {
+          "p10": 0.699999988079071,
+          "ap": 0.3144775799342564,
+          "top10": [
+            "b94eb13b-6189d792.jpg",
+            "b9b53753-91a5d5f8.jpg",
+            "b90327ce-86c1d1f4.jpg",
+            "b263f57d-1ccf6e51.jpg",
+            "b26cfcdc-2e290c42.jpg",
+            "b355880f-7cb7ed1e.jpg",
+            "b45f01c5-85bc12e8.jpg",
+            "b94a9ed0-08112e6a.jpg",
+            "b9332578-307665bc.jpg",
+            "b9d34460-5d3c8bcf.jpg"
+          ]
+        }
+      },
+      {
+        "query": "a bus in the snow",
+        "scene": "snowy",
+        "targets": [
+          "bus"
+        ],
+        "matches": 18,
+        "reachable": 3,
+        "clip": {
+          "p10": 0.20000000298023224,
+          "ap": 0.14177403185102674,
+          "top10": [
+            "bcb356f6-520dd65c.jpg",
+            "b355880f-7cb7ed1e.jpg",
+            "baa618bf-40e56190.jpg",
+            "b36a5c73-437be32a.jpg",
+            "b45f01c5-85bc12e8.jpg",
+            "b700e409-b6515113.jpg",
+            "b2cbf6d8-732b47be.jpg",
+            "bac1a0cf-45bef9f0.jpg",
+            "b6804637-851a6e28.jpg",
+            "ba97a966-4d0c78a3.jpg"
+          ]
+        },
+        "hybrid": {
+          "p10": 0.30000001192092896,
+          "ap": 0.15705181492699516,
+          "top10": [
+            "bcb356f6-520dd65c.jpg",
+            "b355880f-7cb7ed1e.jpg",
+            "baa618bf-40e56190.jpg",
+            "b45f01c5-85bc12e8.jpg",
+            "b7b07700-ba279921.jpg",
+            "b9332578-307665bc.jpg",
+            "b82ad485-481e148c.jpg",
+            "b3a84a0f-0fb529e1.jpg",
+            "b9d34460-5d3c8bcf.jpg",
+            "b965ce1b-ad83b0ff.jpg"
+          ]
+        },
+        "scene_aware": {
+          "p10": 0.30000001192092896,
+          "ap": 0.18807033697764078,
+          "top10": [
+            "baa618bf-40e56190.jpg",
+            "b3a84a0f-0fb529e1.jpg",
+            "b8a28c17-5befd35a.jpg",
+            "b45f01c5-85bc12e8.jpg",
+            "bcb356f6-520dd65c.jpg",
+            "b94a9ed0-08112e6a.jpg",
+            "b9d34460-5d3c8bcf.jpg",
+            "b355880f-7cb7ed1e.jpg",
+            "b9332578-307665bc.jpg",
+            "b965ce1b-ad83b0ff.jpg"
+          ]
+        }
+      },
+      {
+        "query": "a pedestrian in the rain",
+        "scene": "rainy",
+        "targets": [
+          "person"
+        ],
+        "matches": 57,
+        "reachable": 21,
+        "clip": {
+          "p10": 0.699999988079071,
+          "ap": 0.36470854909796463,
+          "top10": [
+            "bd1b8b79-6a41406e.jpg",
+            "b48f3f71-eec18320.jpg",
+            "b45f01c5-85bc12e8.jpg",
+            "bcf8b229-8bcd6901.jpg",
+            "bd1b8b79-eb8f047f.jpg",
+            "b700e409-b6515113.jpg",
+            "b5afd0ea-222fae7e.jpg",
+            "b836b14a-fb13c905.jpg",
+            "bd507fe5-eca39153.jpg",
+            "b9ecc316-2fdb6c92.jpg"
+          ]
+        },
+        "hybrid": {
+          "p10": 0.800000011920929,
+          "ap": 0.41620589139168723,
+          "top10": [
+            "b45f01c5-85bc12e8.jpg",
+            "bcf8b229-8bcd6901.jpg",
+            "b700e409-b6515113.jpg",
+            "b836b14a-fb13c905.jpg",
+            "bd507fe5-eca39153.jpg",
+            "b57b533b-cabdbef5.jpg",
+            "baa59d18-90fc3158.jpg",
+            "b9b53753-91a5d5f8.jpg",
+            "bc5fa92b-97ad7b5d.jpg",
+            "b4fa53bd-ca8d0317.jpg"
+          ]
+        },
+        "scene_aware": {
+          "p10": 0.699999988079071,
+          "ap": 0.38722416392543857,
+          "top10": [
+            "bcf8b229-8bcd6901.jpg",
+            "b836b14a-fb13c905.jpg",
+            "bca10f4f-2deaf782.jpg",
+            "b9b53753-91a5d5f8.jpg",
+            "bc5fa92b-97ad7b5d.jpg",
+            "bb5cc516-eb91e8c8.jpg",
+            "bb7696a2-4c117c92.jpg",
+            "bd507fe5-eca39153.jpg",
+            "b57b533b-cabdbef5.jpg",
+            "b4fa53bd-ca8d0317.jpg"
+          ]
+        }
+      },
+      {
+        "query": "a pedestrian in the snow",
+        "scene": "snowy",
+        "targets": [
+          "person"
+        ],
+        "matches": 60,
+        "reachable": 13,
+        "clip": {
+          "p10": 0.5,
+          "ap": 0.2641863187154134,
+          "top10": [
+            "b2d8704e-66d10551.jpg",
+            "baa618bf-40e56190.jpg",
+            "b2cbf6d8-732b47be.jpg",
+            "b3dfa1f5-9f4eded2.jpg",
+            "b37c5be2-b9164b91.jpg",
+            "b45f01c5-85bc12e8.jpg",
+            "b1d0a191-28f0e779.jpg",
+            "bdbdc4df-8b2c5f23.jpg",
+            "b204a5c1-064b0040.jpg",
+            "bdbdc4df-2f7a140d.jpg"
+          ]
+        },
+        "hybrid": {
+          "p10": 0.6000000238418579,
+          "ap": 0.28888187408447263,
+          "top10": [
+            "b2d8704e-66d10551.jpg",
+            "b45f01c5-85bc12e8.jpg",
+            "b1d0a191-28f0e779.jpg",
+            "b700e409-b6515113.jpg",
+            "b6b047b4-7bdf1e93.jpg",
+            "b8086e12-c35af994.jpg",
+            "b36a5c73-437be32a.jpg",
+            "b2f48fc3-0b8ff39a.jpg",
+            "bac25f5a-af4fd9fd.jpg",
+            "bac1a0cf-45bef9f0.jpg"
+          ]
+        },
+        "scene_aware": {
+          "p10": 0.800000011920929,
+          "ap": 0.31827910741170246,
+          "top10": [
+            "b1d0a191-28f0e779.jpg",
+            "b8086e12-c35af994.jpg",
+            "b36a5c73-437be32a.jpg",
+            "bbf7e280-19aed161.jpg",
+            "b2d8704e-66d10551.jpg",
+            "bac25f5a-af4fd9fd.jpg",
+            "ba9ac2e8-67f85af0.jpg",
+            "b2f48fc3-0b8ff39a.jpg",
+            "bac1a0cf-45bef9f0.jpg",
+            "b6b047b4-7bdf1e93.jpg"
+          ]
+        }
+      },
+      {
+        "query": "a truck in the rain",
+        "scene": "rainy",
+        "targets": [
+          "truck"
+        ],
+        "matches": 45,
+        "reachable": 21,
+        "clip": {
+          "p10": 0.4000000059604645,
+          "ap": 0.3439530266655816,
+          "top10": [
+            "bd1b8b79-6a41406e.jpg",
+            "bd1b8b79-eb8f047f.jpg",
+            "b836b14a-fb13c905.jpg",
+            "b415973a-b39bd6de.jpg",
+            "bbe91656-17f3e492.jpg",
+            "bcf8b229-8bcd6901.jpg",
+            "b26cfcdc-7b00747d.jpg",
+            "b4f4e648-58e39e89.jpg",
+            "b7ad4512-145bbccb.jpg",
+            "be2ec34b-bcdc0b2a.jpg"
+          ]
+        },
+        "hybrid": {
+          "p10": 0.800000011920929,
+          "ap": 0.4427172342936198,
+          "top10": [
+            "bd1b8b79-eb8f047f.jpg",
+            "b415973a-b39bd6de.jpg",
+            "b26cfcdc-7b00747d.jpg",
+            "b4f4e648-58e39e89.jpg",
+            "be2ec34b-bcdc0b2a.jpg",
+            "b97124d9-bea19450.jpg",
+            "b9d34460-809d2dd4.jpg",
+            "ba01e7b7-4c136c35.jpg",
+            "b3ef316c-2906f850.jpg",
+            "bd507fe5-eca39153.jpg"
+          ]
+        },
+        "scene_aware": {
+          "p10": 0.6000000238418579,
+          "ap": 0.3997431437174479,
+          "top10": [
+            "bd1b8b79-eb8f047f.jpg",
+            "b61456bb-5bfb50ee.jpg",
+            "bd1b8b79-b42eda04.jpg",
+            "b97124d9-bea19450.jpg",
+            "b9b16444-feb0b3a5.jpg",
+            "ba01e7b7-4c136c35.jpg",
+            "b4f4e648-58e39e89.jpg",
+            "be2ec34b-bcdc0b2a.jpg",
+            "b376c5c2-07a93591.jpg",
+            "b26cfcdc-7b00747d.jpg"
+          ]
+        }
+      },
+      {
+        "query": "a truck in the snow",
+        "scene": "snowy",
+        "targets": [
+          "truck"
+        ],
+        "matches": 55,
+        "reachable": 10,
+        "clip": {
+          "p10": 0.30000001192092896,
+          "ap": 0.19313848668878728,
+          "top10": [
+            "b36a5c73-437be32a.jpg",
+            "b6804637-851a6e28.jpg",
+            "bb5a3238-ab2ba223.jpg",
+            "baa618bf-40e56190.jpg",
+            "b2cbf6d8-732b47be.jpg",
+            "b1d0a191-28f0e779.jpg",
+            "bdbdc4df-2f7a140d.jpg",
+            "bb6b9678-771c7e62.jpg",
+            "bdbdc4df-8b2c5f23.jpg",
+            "bc4a16d5-a4cc1adf.jpg"
+          ]
+        },
+        "hybrid": {
+          "p10": 0.6000000238418579,
+          "ap": 0.23987119848077948,
+          "top10": [
+            "b36a5c73-437be32a.jpg",
+            "bb5a3238-ab2ba223.jpg",
+            "b2cbf6d8-732b47be.jpg",
+            "bac1a0cf-45bef9f0.jpg",
+            "b204a5c1-064b0040.jpg",
+            "b36a5c73-64eacfbf.jpg",
+            "b415973a-b39bd6de.jpg",
+            "b29806ee-7194648d.jpg",
+            "b4eee282-a7157230.jpg",
+            "b440d54c-5f5ff777.jpg"
+          ]
+        },
+        "scene_aware": {
+          "p10": 0.6000000238418579,
+          "ap": 0.1945229790427468,
+          "top10": [
+            "b99c5931-2ded1a3c.jpg",
+            "bb5a3238-ab2ba223.jpg",
+            "b2ae4fc5-d1082ddf.jpg",
+            "b8a135c9-3cbeb1c8.jpg",
+            "b204a5c1-064b0040.jpg",
+            "b36a5c73-437be32a.jpg",
+            "b4eee282-a7157230.jpg",
+            "b36a5c73-64eacfbf.jpg",
+            "b70692e1-fcb7203c.jpg",
+            "b2cbf6d8-732b47be.jpg"
+          ]
+        }
+      },
+      {
+        "query": "a bus at night",
+        "scene": "night",
+        "targets": [
+          "bus"
+        ],
+        "matches": 52,
+        "reachable": 9,
+        "clip": {
+          "p10": 0.4000000059604645,
+          "ap": 0.1581125442798321,
+          "top10": [
+            "b8a28c17-5befd35a.jpg",
+            "bcaf73c1-da948771.jpg",
+            "b75f814e-4b7257ae.jpg",
+            "b5a50c2d-113da15f.jpg",
+            "b46009c2-f64f79ff.jpg",
+            "b2cf78ec-6043f571.jpg",
+            "b3f17367-d730de0b.jpg",
+            "bbe2ac68-e15af654.jpg",
+            "bd1ae0c2-dfbaafca.jpg",
+            "bd5bb58b-7087c7f3.jpg"
+          ]
+        },
+        "hybrid": {
+          "p10": 0.5,
+          "ap": 0.18120215489314154,
+          "top10": [
+            "b8a28c17-5befd35a.jpg",
+            "bcaf73c1-da948771.jpg",
+            "b75f814e-4b7257ae.jpg",
+            "b2cf78ec-6043f571.jpg",
+            "b3f17367-d730de0b.jpg",
+            "b5dd20c5-4e1112c7.jpg",
+            "bafe41f1-96b00f10.jpg",
+            "bca3720a-72374014.jpg",
+            "b6f77fda-02b6e75b.jpg",
+            "bdcd6f24-0b1af2bf.jpg"
+          ]
+        },
+        "scene_aware": {
+          "p10": 0.6000000238418579,
+          "ap": 0.19501291788541353,
+          "top10": [
+            "b4ca8154-fd2ddd24.jpg",
+            "bca3720a-72374014.jpg",
+            "b5dd20c5-4e1112c7.jpg",
+            "b2cf78ec-6043f571.jpg",
+            "b6f77fda-02b6e75b.jpg",
+            "bafe41f1-96b00f10.jpg",
+            "b75f814e-4b7257ae.jpg",
+            "b8a28c17-5befd35a.jpg",
+            "bcaf73c1-da948771.jpg",
+            "b3f17367-d730de0b.jpg"
+          ]
+        }
+      }
+    ],
+    "mean": {
+      "clip": {
+        "p10": 0.38571428826877047,
+        "ap": 0.24321984348504203
+      },
+      "hybrid": {
+        "p10": 0.6142857245036534,
+        "ap": 0.2924405781766208
+      },
+      "scene_aware": {
+        "p10": 0.6142857245036534,
+        "ap": 0.2853328898420923
+      }
+    }
+  }
+}

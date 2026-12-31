@@ -9,6 +9,7 @@ model/
 data/images/
 data/sample.json
 data/urls.txt
+data/detections.pt.tmp
 
 # Python
 __pycache__/
