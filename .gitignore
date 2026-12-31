@@ -21,3 +21,4 @@ venv/
 .env
 .env.*
 .DS_Store
+data/metadata.jsonl
